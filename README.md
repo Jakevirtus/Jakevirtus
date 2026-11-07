@@ -82,4 +82,4 @@ Python-приложение для анализа банковских опер�
 - VK: [https://vk.ru/fdkfejkqwj](https://vk.ru/fdkfejkqwj)
 - Email: alexanderlebedev339@gmail.com
 
-Код должен быть чистым. Тесты — зелеными. А `flake8` — молчаливым. 🚀
+
